@@ -1,0 +1,22 @@
+{
+    "name": "acenetics/branch",
+    "description": "",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\Branch\\": "app/",
+            "Modules\\Branch\\Database\\Factories\\": "database/factories/",
+            "Modules\\Branch\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Branch\\Tests\\": "tests/"
+        }
+    }
+}

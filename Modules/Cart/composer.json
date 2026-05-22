@@ -1,0 +1,13 @@
+{
+  "name": "acenetics/cart",
+  "description": "",
+  "authors": [
+    {
+      "name": "AceNetics",
+      "email": "info@acenetics.dev"
+    }
+  ],
+  "require": {
+    "php": "^8.2.0"
+  }
+}

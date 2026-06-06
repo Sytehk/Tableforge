@@ -1,0 +1,17 @@
+{
+    "name": "acenetics/discount",
+    "description": "",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\Discount\\": "app/",
+            "Modules\\Discount\\Database\\Factories\\": "database/factories/",
+            "Modules\\Discount\\Database\\Seeders\\": "database/seeders/"
+        }
+    }
+}

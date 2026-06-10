@@ -1,0 +1,16 @@
+{
+    "name": "acenetics/export",
+    "description": "",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\Export\\": "app/",
+            "Modules\\Export\\Tests\\": "tests/"
+        }
+    }
+}

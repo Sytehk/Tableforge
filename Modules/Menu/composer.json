@@ -1,0 +1,17 @@
+{
+    "name": "acenetics/menu",
+    "description": "",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\Menu\\": "app/",
+            "Modules\\Menu\\Database\\Factories\\": "database/factories/",
+            "Modules\\Menu\\Database\\Seeders\\": "database/seeders/"
+        }
+    }
+}

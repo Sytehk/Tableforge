@@ -1,0 +1,21 @@
+{
+  "name": "acenetics/order",
+  "description": "",
+  "authors": [
+    {
+      "name": "AceNetics",
+      "email": "info@acenetics.dev"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Modules\\Order\\": "app/",
+      "Modules\\Order\\Database\\Seeders\\": "database/seeders/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Modules\\Order\\Tests\\": "tests/"
+    }
+  }
+}

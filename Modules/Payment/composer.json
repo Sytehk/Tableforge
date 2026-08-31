@@ -1,0 +1,15 @@
+{
+    "name": "acenetics/payment",
+    "description": "",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\Payment\\": "app/"
+        }
+    }
+}

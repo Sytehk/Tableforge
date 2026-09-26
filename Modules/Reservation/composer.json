@@ -1,0 +1,22 @@
+{
+  "name": "acenetics/reservation",
+  "description": "",
+  "authors": [
+    {
+      "name": "AceNetics",
+      "email": "info@acenetics.dev"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Modules\\Reservation\\": "app/",
+      "Modules\\Reservation\\Database\\Factories\\": "database/factories/",
+      "Modules\\Reservation\\Database\\Seeders\\": "database/seeders/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Modules\\Reservation\\Tests\\": "tests/"
+    }
+  }
+}

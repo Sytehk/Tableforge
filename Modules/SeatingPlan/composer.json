@@ -1,0 +1,22 @@
+{
+    "name": "acenetics/seatingplan",
+    "description": "",
+    "authors": [
+        {
+      "name": "AceNetics",
+      "email": "info@acenetics.dev"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\SeatingPlan\\": "app/",
+            "Modules\\SeatingPlan\\Database\\Factories\\": "database/factories/",
+            "Modules\\SeatingPlan\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\SeatingPlan\\Tests\\": "tests/"
+        }
+    }
+}

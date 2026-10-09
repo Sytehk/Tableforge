@@ -1,0 +1,16 @@
+{
+    "name": "acenetics/tax",
+    "description": "",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\Tax\\": "app/",
+            "Modules\\Tax\\Database\\Seeders\\": "database/seeders/"
+        }
+    }
+}

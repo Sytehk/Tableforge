@@ -1,0 +1,30 @@
+{
+    "name": "acenetics/sms",
+    "description": "Tableforge SMS notification integration.",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "require": {
+        "prgayman/laravel-sms": "^1.6.4"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Sms\\": "app/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Sms\\Tests\\": "tests/"
+        }
+    }
+}

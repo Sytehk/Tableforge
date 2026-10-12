@@ -1,0 +1,20 @@
+{
+    "name": "acenetics/tool",
+    "description": "",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\Tool\\": "app/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Tool\\Tests\\": "tests/"
+        }
+    }
+}

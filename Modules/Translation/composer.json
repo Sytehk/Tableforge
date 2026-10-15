@@ -1,0 +1,19 @@
+{
+    "name": "acenetics/translation",
+    "description": "",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "require": {
+        "spatie/laravel-translatable": "^6.11"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Translation\\": "app/",
+            "Modules\\Translation\\Tests\\": "tests/"
+        }
+    }
+}

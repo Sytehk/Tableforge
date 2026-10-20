@@ -1,0 +1,20 @@
+{
+    "name": "acenetics/user-preference",
+    "description": "User-owned preferences",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\UserPreference\\": "app/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\UserPreference\\Tests\\": "tests/"
+        }
+    }
+}

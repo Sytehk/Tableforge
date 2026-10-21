@@ -1,0 +1,17 @@
+{
+    "name": "acenetics/voucher",
+    "description": "",
+    "authors": [
+        {
+            "name": "AceNetics",
+            "email": "info@acenetics.dev"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Modules\\Voucher\\": "app/",
+            "Modules\\Voucher\\Database\\Factories\\": "database/factories/",
+            "Modules\\Voucher\\Database\\Seeders\\": "database/seeders/"
+        }
+    }
+}
